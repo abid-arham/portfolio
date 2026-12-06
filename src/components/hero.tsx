@@ -21,7 +21,7 @@ function Portrait() {
           width={800}
           height={800}
           priority
-          sizes="(min-width: 1024px) 18rem, 13rem"
+          sizes="(min-width: 1024px) 27rem, 13rem"
           className="size-full object-cover"
         />
       </div>

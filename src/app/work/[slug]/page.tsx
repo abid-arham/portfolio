@@ -149,7 +149,7 @@ export default async function CaseStudyPage({
                 width={project.cover.width}
                 height={project.cover.height}
                 priority
-                sizes="(min-width: 1024px) 64rem, 100vw"
+                sizes="(min-width: 1024px) 96rem, 100vw"
                 className="w-full rounded-xl border border-rule"
               />
             </figure>
