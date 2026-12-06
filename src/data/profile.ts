@@ -12,7 +12,7 @@ export const profile = {
   location: "Dhaka, Bangladesh",
   email: "mix.arham@gmail.com",
   phone: "+8801751921343",
-  resumeUrl: "/Abid_Arham_Resume_Internship.pdf",
+  resumeUrl: "/Abid_Arham_Resume.pdf",
 
   /**
    * Set to null to drop the portrait entirely — the hero reflows to a single
